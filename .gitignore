@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated logs (created by screen_setup.py at runtime)
+setup.log
+setup_error.log
+
+# Temp patch scripts (used during refactors)
+_patch.py
+_strip.py
+*.bak
+*.tmp

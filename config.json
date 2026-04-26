@@ -1,0 +1,143 @@
+{
+  "monitors": [
+    {
+      "index": 3,
+      "description": "Monitor 1 - Laptop (1920x1080)",
+      "quadrants": {
+        "top_left": {
+          "type": "chrome_pwa",
+          "name": "YouTube",
+          "app_id": "agimnkijcaahngcdmfeangaknmldooml",
+          "title_hint": "YouTube",
+          "launch_delay": 3.0
+        },
+        "bottom_left": {
+          "type": "terminal_grid",
+          "name": "Terminal Grid 1 (2x2)",
+          "launch_delay": 2.0,
+          "panes": [
+            {
+              "directory": "C:\\Users\\kevin\\Desktop\\kNIHexplorer040526",
+              "command": "npm run dev"
+            },
+            {
+              "directory": "C:\\Users\\kevin\\Desktop\\kyahoofinance032926",
+              "command": "npm start"
+            },
+            {
+              "directory": "C:\\Users\\kevin\\Desktop\\ktopologymath040226",
+              "command": "npm run dev"
+            },
+            {
+              "directory": "C:\\Users\\kevin\\Desktop\\kworlddatamap032926",
+              "command": "npm run start"
+            }
+          ]
+        },
+        "bottom_right": {
+          "type": "terminal_grid",
+          "name": "Terminal Grid 2 (2x2)",
+          "launch_delay": 2.0,
+          "panes": [
+            {
+              "directory": "C:\\Users\\kevin\\Desktop\\vocabmaster-master",
+              "command": "firebase serve --only hosting"
+            },
+            {
+              "directory": "C:\\Users\\kevin\\Desktop\\polyglot-main",
+              "command": "npm start"
+            },
+            {
+              "directory": "C:\\Users\\kevin\\Desktop\\languageLearning041126\\polyglot",
+              "command": "npm run dev -- --port 44402"
+            },
+            {
+              "directory": "",
+              "command": ""
+            }
+          ]
+        },
+        "top_right": {
+          "type": "powershell",
+          "name": "Win PowerShell",
+          "launch_delay": 1.5,
+          "tab_title": "Win",
+          "command": "wsl --cd /mnt/c/Users/kevin/Desktop/k-win-screen-setup-041326"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "description": "Monitor 2 - Samsung U28590D #1",
+      "quadrants": {
+        "top_left": {
+          "type": "powershell",
+          "name": "NIH powershell",
+          "launch_delay": 1.0,
+          "tab_title": "NIH",
+          "command": "cd 'C:\\Users\\kevin\\Desktop\\kNIHexplorer040526'; ollama launch opencode --model glm-5.1:cloud"
+        },
+        "top_right": {
+          "type": "powershell",
+          "name": "Yahoo PowerShell",
+          "launch_delay": 1.0,
+          "tab_title": "Yahoo",
+          "command": "cd 'C:\\Users\\kevin\\Desktop\\kyahoofinance032926'; ollama launch opencode --model glm-5.1:cloud"
+        },
+        "bottom_left": {
+          "type": "powershell",
+          "name": "Vocab PowerShell",
+          "launch_delay": 1.0,
+          "tab_title": "Vocab",
+          "command": "cd 'C:\\Users\\kevin\\Desktop\\vocabmaster-master'; claude --dangerously-skip-permissions"
+        },
+        "bottom_right": {
+          "type": "powershell",
+          "name": "Poly-1 PowerShell",
+          "launch_delay": 1.0,
+          "tab_title": "Poly-1",
+          "command": "cd 'C:\\Users\\kevin\\Desktop\\polyglot-main'; claude --dangerously-skip-permissions"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "description": "Monitor 3 - Samsung U28590D #2",
+      "quadrants": {
+        "top_left": {
+          "type": "powershell",
+          "name": "Reality PowerShell",
+          "launch_delay": 1.0,
+          "tab_title": "Reality",
+          "command": "cd 'C:\\Users\\kevin\\Desktop\\ktopologymath040226'; ollama launch opencode --model glm-5.1:cloud"
+        },
+        "top_right": {
+          "type": "powershell",
+          "name": "Map PowerShell",
+          "launch_delay": 1.0,
+          "tab_title": "Map",
+          "command": "cd 'C:\\Users\\kevin\\Desktop\\kworlddatamap032926'; ollama launch opencode --model glm-5.1:cloud"
+        },
+        "bottom_left": {
+          "type": "powershell",
+          "name": "Poly-2 PowerShell",
+          "launch_delay": 1.0,
+          "tab_title": "Poly-2",
+          "command": "cd 'C:\\Users\\kevin\\Desktop\\languageLearning041126'; claude --dangerously-skip-permissions"
+        },
+        "bottom_right": {
+          "type": "powershell",
+          "name": "Ollama PowerShell",
+          "launch_delay": 1.0,
+          "tab_title": "Ollama-4-Android",
+          "command": "cd 'C:\\Users\\kevin\\Desktop\\ollama4android041326'; claude --dangerously-skip-permissions"
+        }
+      }
+    },
+    {
+      "index": 0,
+      "description": "Monitor 4 - Samsung Odyssey G5 (2560x1440 144Hz) [Primary]",
+      "quadrants": {}
+    }
+  ]
+}

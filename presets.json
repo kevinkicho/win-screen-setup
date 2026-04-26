@@ -1,0 +1,9 @@
+[
+  {
+    "type": "powershell",
+    "name": "NIH powershell",
+    "launch_delay": 1.0,
+    "tab_title": "NIH",
+    "command": "cd 'C:\\Users\\kevin\\Desktop\\kNIHexplorer040526'; ollama launch opencode --model glm-5.1:cloud"
+  }
+]

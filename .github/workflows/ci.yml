@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    name: Syntax + Import (Windows / Python ${{ matrix.python-version }})
+    runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Show Python version
+        run: python --version
+
+      - name: Compile all .py files
+        run: |
+          python -m py_compile gui.py
+          python -m py_compile screen_setup.py
+          python -m py_compile theme.py
+          python -m py_compile pill_button.py
+          python -m py_compile win32_helpers.py
+
+      - name: Import smoke test
+        run: python -c "import theme, pill_button, win32_helpers, screen_setup, gui; print('all modules import OK')"
+
+      - name: --detect (verify CLI runs)
+        run: python screen_setup.py --detect

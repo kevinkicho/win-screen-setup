@@ -4,6 +4,8 @@ A zero-dependency Windows 11 tool for configuring and launching multi-monitor wo
 
 Built with Python's tkinter and the Win32 API via ctypes. No pip install required.
 
+![Screenshot](screenshot.png)
+
 ---
 
 ## Features
